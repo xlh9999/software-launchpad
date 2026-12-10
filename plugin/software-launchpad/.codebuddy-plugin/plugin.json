@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "software-launchpad",
+  "version": "1.1.0",
+  "description": "从一句想法到能用的软件，全程陪跑：确定方案、配置环境、搭建项目、逐项开发、发布上线。",
+  "author": {
+    "name": "xiao-xiong"
+  },
+  "license": "MIT",
+  "keywords": [
+    "零基础",
+    "产品规划",
+    "开发陪跑",
+    "beginner",
+    "app-builder",
+    "no-code-thinking"
+  ],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "软件启动台",
+          "en": "Software Launchpad"
+        },
+        "description": {
+          "zh": "零基础用户的开发陪跑员。从一句想法开始，逐步确定形态与技术方案，配置开发环境，搭出能跑的项目，逐个功能实现，最后发布上线。每一步都会先解释、再询问、经你确认后才动手。",
+          "en": "An end-to-end companion for first-time builders. Turn a vague idea into a shipped product: decide the approach, set up the toolchain, scaffold a runnable project, build features one at a time, and publish it. Explain first, ask before acting."
+        }
+      }
+    }
+  }
+}

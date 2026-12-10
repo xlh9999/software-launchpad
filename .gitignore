@@ -1,0 +1,14 @@
+# 历史归档与演示素材，不进版本库
+_archive/
+demo-video/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# 本地状态
+.launchpad/
+*.log

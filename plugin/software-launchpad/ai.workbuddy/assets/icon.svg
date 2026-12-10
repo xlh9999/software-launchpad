@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="软件启动台">
+  <rect x="0" y="0" width="128" height="128" rx="28" fill="#2F6BFF"/>
+  <path d="M30 90 L54 62 L74 76 L98 38" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="98" cy="38" r="10" fill="#FFFFFF"/>
+  <rect x="26" y="98" width="76" height="5" rx="2.5" fill="#FFFFFF" opacity="0.55"/>
+</svg>
